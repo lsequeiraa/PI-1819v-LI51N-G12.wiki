@@ -13,3 +13,7 @@ PUT /users
 7. Correr `npm run yama` para iniciar o programa.
 
 Depois de correr estes passo, o programa deverá encontra-se, por defeito, disponivel na página `http://localhost:3000/`.
+
+8. (Opcional) Caso deseje colocar alguns dados na base de dados, ao correr o comando `npm run fill` dois utilizadores com duas playlists serão colocados. Os utilizadores e as suas passwords são os seguintes, respetivamente:
+* User: PI **|** Pass: G12
+* User: G12 **|** Pass: PI
