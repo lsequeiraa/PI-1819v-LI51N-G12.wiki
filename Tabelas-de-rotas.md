@@ -12,3 +12,6 @@ Tabela de rotas
 |PLAYLIST|GET|/playlists/{pid}|n/a|n/a| Gets info about a playlist|Playlist object|
 |PLAYLIST|PUT|/playlists/{pid}/track/music|n/a|String artist String name|Adds a track to a playlists|Playlist object editable information|
 |PLAYLIST|DELETE|/playlists/{pid}/track/{mbid}|n/a|n/a|Removes a track from a playlist|Playlist object|
+
+
+* Para mais informação sobre outputs consulte a [Tabela de Outputs](https://github.com/lsequeiraa/PI-1819v-LI51N-G12/wiki/Tabela-de-Outputs)
